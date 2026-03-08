@@ -5,4 +5,24 @@ app.get('/',(req,res)=>{
     res.send("third")
 })
 
-app.listen(5137)
+
+
+const notes=[
+    {
+        title:'title 1',
+        description: "description 1"
+    },
+
+    {
+        title:'title 1',
+        description: "description 1"
+    }
+]
+
+
+
+
+app.listen(5137 ,()=>{
+    console.log("running");
+    
+})   
